@@ -1,0 +1,13 @@
+# Built by build_bundle.ps1 / shipped in the Releases zip, too large for git
+python/
+models/
+_build_tmp/
+*.zip
+
+# Outputs and test audio
+*.transcript.txt
+*.wav
+*.mp3
+*.m4a
+*.flac
+__pycache__/
